@@ -1,0 +1,4 @@
+node_modules/
+auth/
+db.json
+qr-login.png

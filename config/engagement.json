@@ -1,0 +1,50 @@
+{
+  "AGENCY_NAME": "Engagement",
+  "ADMIN_JIDS": ["59170171955@s.whatsapp.net"],
+  "COUNTRIES": {
+    "bolivia": { "code": "BO", "currency": "BOB", "symbol": "Bs" },
+    "argentina": { "code": "AR", "currency": "ARS", "symbol": "$" },
+    "mexico": { "code": "MX", "currency": "MXN", "symbol": "$" }
+  },
+  "PAYMENT": {
+    "BO": {
+      "qrPath": "data/medios/qr.jpg",
+      "bank": "Banco X",
+      "account": "000-0000000",
+      "holder": "Engagement SRL",
+      "notes": "Envía el comprobante para emitir la factura."
+    },
+    "AR": {
+      "qrPath": "data/medios/qr.jpg",
+      "cbu": "0000000000000000000000",
+      "alias": "ENGAGEMENT.PAGOS",
+      "holder": "Engagement SA",
+      "notes": "Envía el comprobante para factura A/B."
+    },
+    "MX": {
+      "qrPath": null,
+      "bank": "Banco Y",
+      "clabe": "000000000000000000",
+      "holder": "Engagement MX",
+      "notes": "Envía el comprobante y RFC para CFDI."
+    }
+  },
+  "TEXTS": {
+    "greeting": "Hola, soy Samantha, asistente virtual de Engagement.",
+    "askCountry": "Indícame tu país: 1) Bolivia  2) Argentina  3) México",
+    "menuTitle": "Menú principal",
+    "menu": [
+      "1. Ver servicios y precios",
+      "2. ¿Quiénes somos?",
+      "3. Portafolio y casos",
+      "4. Hablar con un asesor",
+      "5. Formas de pago y facturación",
+      "6. Gestión de Redes Sociales",
+      "7. Publicidad y Performance (Ads)",
+      "8. Volver al menú"
+    ],
+    "whoWeAre": "Somos Engagement, una agencia de marketing digital enfocada en resultados, creatividad y performance basada en datos. Trabajamos con marcas que buscan crecer de forma sostenible mediante estrategias claras, ejecución ágil y optimización continua.",
+    "contactSales": "En un momento un asesor de Engagement te atenderá.",
+    "paymentIntro": "Información de pago y facturación. Si necesitas ayuda, elige 4 para hablar con un asesor."
+  }
+}
